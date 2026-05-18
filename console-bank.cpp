@@ -13,7 +13,8 @@ using namespace std;
 void printHeader(const string &title)
 {
     string bankName = "Islamic Bank Limited";
-    // width based on whichever string is longer, with a bit of padding on each side
+
+    // width based on whichever string is longer, with a bit of padding on each side,
     int width = (int)max(bankName.size(), title.size()) + 4;
     string sep(width, '-');
 
