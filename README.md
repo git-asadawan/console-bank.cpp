@@ -2,14 +2,6 @@
 
 A beginner-friendly, console-based Bank Management System written in **C++**. Built around a fictional *Islamic Bank Limited (IBL)*, this project demonstrates core Object-Oriented Programming concepts in a clean, interactive terminal interface — perfect for students and beginners looking for a solid C++ portfolio project.
 
----
-
-## 📌 Suggested Repo Name
-
-**`IBL-Console-Banking`** or **`console-bank-cpp`**
-
----
-
 ## ✨ Features at a Glance
 
 | Feature | Details |
